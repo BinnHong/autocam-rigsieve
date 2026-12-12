@@ -1,0 +1,3 @@
+# Keep the Bash runner and hashed experiment inputs identical across checkouts.
+* text=auto eol=lf
+*.png binary

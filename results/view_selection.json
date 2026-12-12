@@ -1,0 +1,185 @@
+{
+  "methods": {
+    "Full": {
+      "views": 47,
+      "mean_ade_m": 2.424745254253512,
+      "mean_fde_m": 5.740365442784631,
+      "mean_relative_l2": 0.0
+    },
+    "Token-L2 Compiler": {
+      "views": 36,
+      "mean_ade_m": 2.377017892928414,
+      "mean_fde_m": 5.652085101999001,
+      "mean_relative_l2": 0.02921107488218695
+    },
+    "Winner-count": {
+      "views": 36,
+      "mean_ade_m": 2.377929142591093,
+      "mean_fde_m": 5.65593573716022,
+      "mean_relative_l2": 0.028742260369472205
+    },
+    "Coverage Compiler": {
+      "views": 36,
+      "mean_ade_m": 2.377929142591093,
+      "mean_fde_m": 5.65593573716022,
+      "mean_relative_l2": 0.028742260369472205
+    },
+    "Uniform": {
+      "views": 36,
+      "mean_ade_m": 2.417962340895493,
+      "mean_fde_m": 5.727223501608622,
+      "mean_relative_l2": 0.14908558558672666
+    },
+    "Geometry": {
+      "views": 36,
+      "mean_ade_m": 2.328640851920237,
+      "mean_fde_m": 5.746273501029074,
+      "mean_relative_l2": 0.09509981963783502
+    },
+    "Random": {
+      "views": 36,
+      "mean_ade_m": 2.5272051162704865,
+      "mean_fde_m": 5.995272366254999,
+      "mean_relative_l2": 0.10943250739946961
+    },
+    "Token-L2 Oracle": {
+      "views": 36,
+      "mean_ade_m": 2.4589151933432865,
+      "mean_fde_m": 5.826708695110408,
+      "mean_relative_l2": 0.012482200283557177
+    }
+  },
+  "delta_fde": {
+    "frames": 40,
+    "scenes": 4,
+    "improved": 24,
+    "worse": 16,
+    "severe_increases": 1,
+    "mean_m": -0.0882803407856313,
+    "median_m": -0.00804617899830945,
+    "min_m": -5.754671231594272,
+    "max_m": 4.915088597161672,
+    "without_largest_gain_m": 0.05701173333766718,
+    "without_largest_loss_m": -0.2165718520150493,
+    "leave_one_scene_out_min_m": -0.11844476860064485,
+    "leave_one_scene_out_max_m": -0.0217153661531045
+  },
+  "winner_coverage_identical_frames": 40,
+  "development_oracle": {
+    "relative_l2_limit": 0.05,
+    "24": {
+      "frames": 60,
+      "mean_relative_l2": 0.0600149791687727,
+      "mean_delta_fde_m": -0.1598204747544636
+    },
+    "36": {
+      "frames": 60,
+      "mean_relative_l2": 0.018578266662855943,
+      "mean_delta_fde_m": -0.009395278844412195
+    }
+  },
+  "timing": {
+    "original": {
+      "frames": 10,
+      "scenes": 4,
+      "calibrations": 2,
+      "repeats": 3,
+      "warmup_per_mode": 3,
+      "calls_per_mode": 30,
+      "methods": {
+        "Full": {
+          "mean_ade_m": 2.2572934568801424,
+          "mean_fde_m": 5.989239705027197,
+          "median_s": 9.388927280499956
+        },
+        "Token-L2 Compiler": {
+          "mean_ade_m": 2.406822517667234,
+          "mean_fde_m": 6.468600029781989,
+          "median_s": 6.860974011500048
+        }
+      },
+      "reduction_pct": 26.924835963425377,
+      "mean_delta_fde_m": 0.47936032475479173,
+      "median_saved_s": 2.3779871699998694,
+      "frames_faster": 10,
+      "min_frame_reduction_pct": 19.24745023248643,
+      "median_frame_reduction_pct": 25.334108051652777,
+      "max_frame_reduction_pct": 31.68323833936979,
+      "per_repeat_reduction_pct": [
+        25.79752558914128,
+        25.159305728164327,
+        29.785440391199145
+      ],
+      "pooled_error_max": 0.0,
+      "path_error_max": 0.0,
+      "runtime": {
+        "cpu_model": null,
+        "architecture": null,
+        "affinity_count": null,
+        "cpu_quota": null,
+        "threads": 4,
+        "torch_interop_threads": null,
+        "opencv_threads": null,
+        "python": "3.10.22",
+        "numpy": null,
+        "torch": "2.9.1+cpu",
+        "opencv": null,
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 1,
+        "prefetch_jpegs_before_each_pair": null
+      }
+    },
+    "paired": {
+      "frames": 40,
+      "scenes": 4,
+      "calibrations": 2,
+      "repeats": 3,
+      "warmup_per_mode": 3,
+      "calls_per_mode": 120,
+      "methods": {
+        "Full": {
+          "mean_ade_m": 2.424745254253512,
+          "mean_fde_m": 5.740365442784631,
+          "median_s": 9.524363821999941
+        },
+        "Token-L2 Compiler": {
+          "mean_ade_m": 2.3770176818539337,
+          "mean_fde_m": 5.652085034355454,
+          "median_s": 7.015506073500092
+        }
+      },
+      "reduction_pct": 26.34147325099805,
+      "mean_delta_fde_m": -0.08828040842917684,
+      "median_saved_s": 2.4905170930001077,
+      "frames_faster": 40,
+      "min_frame_reduction_pct": 12.189460949248376,
+      "median_frame_reduction_pct": 25.25289679988954,
+      "max_frame_reduction_pct": 39.19661098034446,
+      "per_repeat_reduction_pct": [
+        27.348870842942986,
+        27.8711709169025,
+        24.003163183461673
+      ],
+      "pooled_error_max": 0.0,
+      "path_error_max": 0.0,
+      "runtime": {
+        "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+        "architecture": "x86_64",
+        "affinity_count": 5,
+        "cpu_quota": 4.0,
+        "threads": 4,
+        "torch_interop_threads": 5,
+        "opencv_threads": 1,
+        "python": "3.10.22",
+        "numpy": "1.26.4",
+        "torch": "2.9.1+cpu",
+        "opencv": "4.11.0",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 1,
+        "prefetch_jpegs_before_each_pair": true
+      }
+    }
+  }
+}

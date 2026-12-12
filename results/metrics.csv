@@ -1,0 +1,52 @@
+id,study,sample,n,count_unit,description,value,unit
+latency_full,view_selection,timed,10,frames,Median CPU latency with 47 views,9.389,s
+fde_timed_full,view_selection,timed,10,frames,Mean FDE with 47 views,5.989,m
+fde_holdout_full,view_selection,holdout,40,frames,Mean FDE with 47 views,5.740,m
+latency_static,view_selection,timed,10,frames,Median CPU latency with 36 views,6.861,s
+fde_timed_static,view_selection,timed,10,frames,Mean FDE with 36 views,6.469,m
+fde_holdout_static,view_selection,holdout,40,frames,Mean FDE with 36 views,5.652,m
+latency_reduction,view_selection,timed,10,frames,Reduction in median CPU latency,26.9,%
+delta_holdout,view_selection,holdout,40,frames,Mean FDE change vs 47 views,-0.088,m
+delta_timed,view_selection,timed,10,frames,Mean FDE change vs 47 views,0.479,m
+delta_worst,view_selection,holdout,40,frames,Maximum FDE increase vs 47 views,4.915,m
+restore_one,restoration,worst_frame,11,interventions,Best FDE recovery adding one view,0.030,m
+restore_pair,restoration,worst_frame,55,interventions,Best FDE recovery adding two views,4.920,m
+restore_dev_half,restoration,dev_severe,2,frames,Frames where the best single restoration recovered at least half the FDE loss,2,count
+restore_batch_match,restoration,worst_frame,509,interventions,Matching winning indices when rescored individually at batch size one,509,count
+swap_best,restoration,worst_frame,396,interventions,Best FDE recovery swapping one view,5.045,m
+swap_worst,restoration,worst_frame,396,interventions,Worst FDE recovery swapping one view,-3.790,m
+forced_slot,restoration,worst_frame,1,frames,FDE change forcing the full-view slot on 36-view candidates,0.010,m
+selected_slot,restoration,worst_frame,1,frames,FDE change with the 36-view winner,4.915,m
+risk_dev_relative_l2,restoration,dev,599,frame_subsets,AUROC of relative token L2 for severe FDE increase,0.617,ratio
+risk_dev_margin_removed_mass_fraction,restoration,dev,599,frame_subsets,AUROC of removed margin fraction for severe FDE increase,0.726,ratio
+risk_holdout_relative_l2,restoration,holdout,400,frame_subsets,AUROC of relative token L2 for severe FDE increase,0.556,ratio
+risk_holdout_margin_removed_mass_fraction,restoration,holdout,400,frame_subsets,AUROC of removed margin fraction for severe FDE increase,0.648,ratio
+rho_added_winner_count,restoration,dev,60,frames,Mean within-frame Spearman of winner count vs one-view recovery by scene,0.022,ratio
+rho_base_l2_reduction,restoration,dev,60,frames,Mean within-frame Spearman of token L2 reduction vs one-view recovery by scene,0.001,ratio
+rho_added_margin_mass,restoration,dev,60,frames,Mean within-frame Spearman of restored margin mass vs one-view recovery by scene,-0.002,ratio
+views_oracle,early_exit,dev,60,frames,Mean views with hindsight exit,30.03,views
+severe_oracle,early_exit,dev,60,frames,Severe FDE increases with hindsight exit,0,count
+views_endpoint,early_exit,dev,60,frames,Mean views with endpoint stability,35.45,views
+severe_endpoint,early_exit,dev,60,frames,Severe FDE increases with endpoint stability,1,count
+views_joint,early_exit,dev,60,frames,Mean views with endpoint and token stability,44.58,views
+severe_joint,early_exit,dev,60,frames,Severe FDE increases with endpoint and token stability,0,count
+views_consecutive,early_exit,dev,60,frames,Mean views with two consecutive stable steps,47.00,views
+severe_consecutive,early_exit,dev,60,frames,Severe FDE increases with two consecutive stable steps,0,count
+prefix_exact,early_exit,all,3500,prefixes,Exact matches between incremental and direct pooling,3500,count
+previous_step,early_exit,dev,1,frames,Endpoint motion from 24 to 30 views on the severe early exit,0.013,m
+exit_error,early_exit,dev,1,frames,FDE increase on that early exit,2.318,m
+prior_views,early_exit,holdout,40,frames,Mean views with endpoint stability,35.93,views
+prior_severe,early_exit,holdout,40,frames,Severe FDE increases with endpoint stability,0,count
+prior_false,early_exit,holdout,37,frames,False stops among early exits,2,count
+prior_early,early_exit,holdout,40,frames,Early exits with endpoint stability,37,count
+policy_share_score,camera_removal,all_yaws,4000,corruptions,Mean FDE change using pooling share and score vs keeping all,0.014,m
+policy_score_only,camera_removal,all_yaws,4000,corruptions,Mean FDE change using score vs keeping all,-0.082,m
+policy_known_error_drop,camera_removal,all_yaws,4000,corruptions,Mean FDE change dropping the corrupted camera vs keeping all,0.065,m
+camera_auc_pool_share,camera_removal,yaw_10,3200,actions,AUROC of pooling share for beneficial removal,0.474,ratio
+camera_auc_mask_motion_m,camera_removal,yaw_10,3200,actions,AUROC of motion after masking for beneficial removal,0.491,ratio
+camera_auc_drop_motion_m,camera_removal,yaw_10,3200,actions,AUROC of motion after removal for beneficial removal,0.514,ratio
+ade_holdout_full,view_selection,holdout,40,frames,Mean ADE with 47 views,2.425,m
+ade_holdout_static,view_selection,holdout,40,frames,Mean ADE with 36 views,2.377,m
+front_drop,camera_removal,front_yaw_10_or_more,400,corruptions,Mean FDE change dropping the corrupted front camera vs keeping all,-0.904,m
+views_probe,omission,dev,60,frames,Mean views with the omitted-view reference,32.55,views
+severe_probe,omission,dev,60,frames,Severe FDE increases with the omitted-view reference,1,count

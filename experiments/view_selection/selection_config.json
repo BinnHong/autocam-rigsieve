@@ -1,0 +1,14 @@
+{
+  "scope": "One fixed list per exact calibration profile",
+  "primary_nominal_budget": 0.75,
+  "mean_fde_increase_max_m": 0.20,
+  "mean_fde_increase_max_fraction": 0.10,
+  "gate_b_comparators": ["Random", "Uniform", "Geometry"],
+  "gate_b_comparison": "For each comparator, the Token-L2 list must have lower mean relative L2 or lower mean FDE on both rig profiles using the same metric for that comparator. The Token-L2 list must also meet the pooled FDE targets.",
+  "gate_c_min_encoder_reduction": 0.15,
+  "gate_c_timing_protocol": "CPU FP32, batch 1; same 10 whole holdout frames in both modes, 3 warmups per mode, 3 alternating measured repeats, warm filesystem cache; paired medians",
+  "geometry_sphere_rays": 4096,
+  "seed": 42,
+  "random_seeds": [0, 1, 2, 3, 4],
+  "oracle_budgets": [0.25, 0.50, 0.75, 1.00]
+}

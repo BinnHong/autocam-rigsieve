@@ -1,0 +1,19 @@
+{
+  "budget_ratios": [0.25, 0.50, 0.75, 1.00],
+  "budget_rounding": "ceil(V * ratio)",
+  "primary_oracle": "Token-L2 greedy, full tokens only",
+  "relative_l2_mean_max": 0.05,
+  "mean_fde_increase_max_m": 0.20,
+  "mean_fde_increase_max_fraction": 0.10,
+  "primary_budget": 0.50,
+  "fallback_budget": 0.75,
+  "fallback_objectives": "same token and FDE thresholds, frozen before oracle evaluation and holdout inspection",
+  "pool_equivalence_atol": 0.00001,
+  "pool_equivalence_rtol": 0.0001,
+  "single_view_direct_pool_atol": 0.0002,
+  "near_max_atol": 0.00001,
+  "near_max_rtol": 0.0001,
+  "oracle_random_seeds": [0, 1, 2, 3, 4],
+  "scene_bootstrap_seed": 42,
+  "scene_bootstrap_replicates": 4000
+}

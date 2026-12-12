@@ -1,0 +1,23 @@
+{
+  "scope":"Offline evaluation of progressively larger view sets",
+  "K":[12,18,24,30,36,42,47],
+  "K_run":[24,30,36,42,47],
+  "primary_order":"O1",
+  "geometry_comparator":"O2",
+  "random_seeds":[11,22,33],
+  "O1_order":"ascending canonical tile index within the 36 retained Token-L2 views, then ascending omitted tiles",
+  "O2_order":"existing compiler.geometry_order, 4096 equal-area ego directions, greedy coverage, canonical tile-ID ties",
+  "O3_order":"profile-frozen numpy PCG64 permutation seeded by [seed, low 32 bits of SHA256(profile ID)]",
+  "thresholds":{"mean_gap_m":0.30,"end_gap_m":0.50,"delta_fde_m":0.20,"severe_delta_fde_m":1.0,"large_endpoint_m":1.0,"relative_mean_fde_increase":0.10},
+  "A_e_m":[0.10,0.25,0.50],
+  "B_C_u":[0.005,0.010,0.020],
+  "C_consecutive":2,
+  "ranking":"minimize development severe count, then conditional false-stop rate (0 if no early stops), then mean views; remaining ties prefer stricter thresholds, C/B/A tie order",
+  "late_flip_diagnostic":"B stability <= 0.25 m and <= 0.010, later endpoint excursion > 1.0 m",
+  "matching":"Top-5 set union uses slot Jaccard plus Hungarian mean XY distance; geometric match requires mean <=0.30 m and endpoint <=0.50 m; closest path tie by slot",
+  "bootstrap":{"n":4000,"seed":42,"cluster":"scene"},
+  "matched_budget_control":"analytic expectation of input-independent mixture of neighboring fixed K_run stages of same order; equal expected views",
+  "tradeoff_test":"prefer lower expected severe count; require false-stop risk no worse and mean FDE no worse than matched mixture, with at least one strict risk or FDE improvement",
+  "cpu_threads":4,"fp32":true,"planner_batch":1,
+  "pooled_direct_atol":0.0002,"trajectory_atol":0.00001,"rtol":0.0001
+}

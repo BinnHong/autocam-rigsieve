@@ -1,0 +1,98 @@
+{
+  "splits": {
+    "dev": {
+      "criteria": {
+        "budget": true,
+        "mean_delta": true,
+        "relative": true,
+        "no_severe": false,
+        "adjacent_control": false
+      },
+      "qualifies": false,
+      "adjacent": {
+        "low": 30,
+        "high": 36,
+        "prob_high": 0.42499999999999954,
+        "avg": 32.55,
+        "mean_fde": 5.957227975870913,
+        "mean_delta_fde": -0.08054058378993456,
+        "severe_rate": 0.04291666666666667,
+        "false_stop_rate": 0.1716666666666667
+      },
+      "random_30_47": {
+        "low": 30,
+        "high": 47,
+        "prob_high": 0.14999999999999983,
+        "avg": 32.55,
+        "mean_fde": 5.930059902387631,
+        "mean_delta_fde": -0.10770865727321684,
+        "severe_rate": 0.04250000000000001,
+        "false_stop_rate": 0.17000000000000004
+      },
+      "fallbacks": 9,
+      "max_fallbacks": 21,
+      "fallback_on_acceptable": 4,
+      "fallback_on_better_fde": 4,
+      "fallback_on_better_by_over_1m": 2,
+      "severe_caught": 2,
+      "severe_missed": 1,
+      "rank_fallbacks_for_all_severe": 30,
+      "rank_mean_views_for_all_severe": 38.5,
+      "mean_change_vs_fixed30": 0.052209618009317005,
+      "diagnostic": {
+        "primary_win": true,
+        "stress_wins": 7,
+        "stress_total": 9,
+        "qualifies": true
+      }
+    },
+    "holdout": {
+      "criteria": {
+        "budget": true,
+        "mean_delta": true,
+        "relative": true,
+        "no_severe": true,
+        "adjacent_control": false
+      },
+      "qualifies": false,
+      "adjacent": {
+        "low": 30,
+        "high": 36,
+        "prob_high": 0.6375000000000005,
+        "avg": 33.825,
+        "mean_fde": 5.634712054001861,
+        "mean_delta_fde": -0.10565338878277061,
+        "severe_rate": 0.015937500000000014,
+        "false_stop_rate": 0.10218749999999996
+      },
+      "random_30_47": {
+        "low": 30,
+        "high": 47,
+        "prob_high": 0.22500000000000017,
+        "avg": 33.825,
+        "mean_fde": 5.634805892392612,
+        "mean_delta_fde": -0.10555955039201878,
+        "severe_rate": 0.0,
+        "false_stop_rate": 0.11624999999999996
+      },
+      "fallbacks": 9,
+      "max_fallbacks": 14,
+      "fallback_on_acceptable": 6,
+      "fallback_on_better_fde": 5,
+      "fallback_on_better_by_over_1m": 2,
+      "severe_caught": 0,
+      "severe_missed": 0,
+      "rank_fallbacks_for_all_severe": null,
+      "rank_mean_views_for_all_severe": null,
+      "mean_change_vs_fixed30": 0.08359150633364454,
+      "diagnostic": {
+        "primary_win": false,
+        "stress_wins": 7,
+        "stress_total": 9,
+        "qualifies": false
+      }
+    }
+  },
+  "inference": false,
+  "diagnostic": false
+}
